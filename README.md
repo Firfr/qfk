@@ -1,5 +1,11 @@
 ## 汉化&修改
 
+- 原项目地址
+  - GitHub仓库 https://github.com/wanghao221/moyu
+- 我汉化和构建docker镜像的仓库
+  - GitHub仓库 https://github.com/Firfr/qfk
+  - Gitee仓库 https://gitee.com/firfe/qfk
+
 当前制作镜像版本(或截止更新日期)：2025年08月16日
 
 首先感谢原作者的开源。[原项目地址](https://github.com/wanghao221/moyu)  
@@ -22,9 +28,14 @@
 
 容器内部端口`5134`，可通过设置参数来指定监听端口。
 
-```bash
-docker pull swr.cn-north-4.myhuaweicloud.com/firfe/qfk:2025.08.16
-```
+- AMD64镜像
+  ```bash
+  swr.cn-north-4.myhuaweicloud.com/firfe/qfk:2025.08.16
+  ```
+- ARM64镜像
+  ```bash
+  swr.cn-north-4.myhuaweicloud.com/firfe/qfk:2025.08.16-arm64
+  ```
 
 ### docker run 命令部署
 
